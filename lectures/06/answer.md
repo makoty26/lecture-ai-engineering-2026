@@ -4,10 +4,10 @@
 
 <!-- [tool call] の行は、表示された行をそのまま貼り付けてください。終わらなかった STEP は、空欄のままでかまいません。 -->
 
--STEP 1 のツール名: glossary_search_glossary   
--STEP 2 の [tool call]: glossary_search_glossary({'query': '3レベル'})   
--STEP 3 の [tool call]: fetch_fetch({'url': '[https://modelcontextprotocol.io/](https://modelcontextprotocol.io/)'})   
--STEP 4 の [tool call]: aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング とは'})（および aws_aws___search_documentation({'search_phrase': 'Using versioning in S3 buckets', 'topics': ['general']})）
+- STEP 1 のツール名: glossary_search_glossary   
+- STEP 2 の [tool call]: glossary_search_glossary({'query': '3レベル'})   
+- STEP 3 の [tool call]: fetch_fetch({'url': '[https://modelcontextprotocol.io/](https://modelcontextprotocol.io/)'})   
+- STEP 4 の [tool call]: aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング とは'})（および aws_aws___search_documentation({'search_phrase': 'Using versioning in S3 buckets', 'topics': ['general']})）
 
 -感想:
 - MCP サーバーの追加でエージェント本体の変更なしにツールが増える仕組みを確認できた。
