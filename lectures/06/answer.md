@@ -9,7 +9,7 @@
 - STEP 3 の [tool call]: fetch_fetch({'url': '[https://modelcontextprotocol.io/](https://modelcontextprotocol.io/)'})   
 - STEP 4 の [tool call]: aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング とは'})（および aws_aws___search_documentation({'search_phrase': 'Using versioning in S3 buckets', 'topics': ['general']})）
 
--感想:
+- 感想:
 - MCP サーバーの追加でエージェント本体の変更なしにツールが増える仕組みを確認できた。
 - `mcp_servers.json` の JSON 構文ミスでサーバーが認識されないケースや、ローカル環境での `GEMINI_API_KEY` 読み込み手順に注意が必要だった。
 - `fetch` や外部 URL 接続の MCP サーバーを使う際は、提供元や通信先・権限の管理を事前に確認したい。
